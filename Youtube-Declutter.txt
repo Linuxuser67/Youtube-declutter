@@ -1,7 +1,7 @@
 [uBlock Origin]
 ! Title: YouTube Declutter
 ! Last modified: Wed Sep  9 06:49:01 AM UTC 2026
-! Homepage: https://github.com/houssemko/Ublock-Origin-filters-for-Youtube
+! Homepage: https://github.com/Linuxuser67/Ublock-Origin-filters-for-Youtube
 ! Licence: MIT license 
 
 ! ---------- HOME & GENERAL LAYOUT ----------

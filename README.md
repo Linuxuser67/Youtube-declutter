@@ -21,7 +21,7 @@ This filter list aims to clean up YouTube's cluttered interface. Inspired by com
 5. Paste the raw URL of this filter list:
    
    ```
-   https://raw.githubusercontent.com/houssemko/Youtube-declutter/main/Youtube-Declutter.txt
+   https://raw.githubusercontent.com/Linuxuser67/Youtube-declutter/main/Youtube-Declutter.txt
    ```
    
 6. Click **"Apply changes"**.
@@ -35,7 +35,7 @@ This filter list aims to clean up YouTube's cluttered interface. Inspired by com
 3. Paste the raw URL of the Brave filter list:
    
    ```
-   https://raw.githubusercontent.com/houssemko/Youtube-declutter/main/Youtube-Declutter-Brave.txt
+   https://raw.githubusercontent.com/Linuxuser67/Youtube-declutter/main/Youtube-Declutter-Brave.txt
    ```
    
 4. The filters will be applied automatically.
