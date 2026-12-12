@@ -46,7 +46,7 @@ youtube.com##[page-subtype="home"] .lockup.ytd-item-section-renderer:has-text(My
 
 ! Hide Podcast and Video Playlist suggestions
 ! Matches the "View full podcast" / "View full playlist" link by href (language-agnostic)
-youtube.com##[page-subtype="home"] ytd-rich-item-renderer:has(a[href^="/playlist?list="])
+youtube.com##ytd-rich-item-renderer:has(a[href^="/playlist?list="])
 youtube.com##[page-subtype="home"] ytd-item-section-renderer:has-text(View full playlist)
 
 ! ---------- AI GARBAGE ----------
