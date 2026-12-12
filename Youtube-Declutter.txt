@@ -1,7 +1,7 @@
 [uBlock Origin]
 ! Title: YouTube Declutter
-! Last modified: Sat Dec 12 14:30:00 UTC 2026
-! Homepage: https://github.com/Linuxuser67/Youtube-declutter
+! Last modified: Wed Sep  9 06:49:01 AM UTC 2026
+! Homepage: https://github.com/Linuxuser67/Ublock-Origin-filters-for-Youtube
 ! Licence: MIT license 
 
 ! ---------- HOME & GENERAL LAYOUT ----------
@@ -11,10 +11,6 @@ youtube.com##[page-subtype="home"] ytd-feed-filter-chip-bar-renderer.style-scope
 youtube.com##yt-related-chip-cloud-renderer.ytd-watch-next-secondary-results-renderer.style-scope
 youtube.com##ytd-item-section-renderer.style-scope.ytd-section-list-renderer[page-subtype="playlist"] > #header.ytd-item-section-renderer > ytd-feed-filter-chip-bar-renderer
 youtube.com##ytd-rich-section-renderer:has-text("Explore more topics")
-
-! Hide the "Related Content" carousel
-! Scoped to www - #content-wrapper is the main page body on music.youtube.com
-www.youtube.com###content-wrapper
 youtube.com##ytd-browse[page-subtype="home"] #dismissible
 
 ! More Video Thumbs
@@ -26,9 +22,6 @@ youtube.com##ytd-rich-item-renderer:remove-attr(is-in-first-column)
 
 ! Watched video tint
 youtube.com##ytd-thumbnail:has(#progress), yt-thumbnail-view-model:has(.ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment):style(opacity: 0.7;)
-
-! Hide new New badge on watch next video thumbnails
-youtube.com##yt-thumbnail-overlay-badge-view-model:has(badge-shape[aria-label="New"])
 
 ! ---------- PLAYLISTS & MIXES ----------
 ! Hide recommended playlists/videos when viewing playlists.
@@ -42,8 +35,8 @@ youtube.com##[page-subtype="home"] .lockup.ytd-item-section-renderer:has-text("M
 youtube.com##[page-subtype="home"] .lockup.ytd-item-section-renderer:has-text("My Mix")
 
 ! Hide Podcast and Video Playlist suggestions
-! Matches the "View full podcast" / "View full playlist" link by href (language-agnostic)
-youtube.com##ytd-rich-item-renderer:has(a[href^="/playlist?list="])
+youtube.com##[page-subtype="home"] ytd-rich-item-renderer:has(a[href]:has-text(/^Podcast/))
+youtube.com##[page-subtype="home"] ytd-rich-item-renderer:has-text("View full playlist")
 youtube.com##[page-subtype="home"] ytd-item-section-renderer:has-text("View full playlist")
 
 ! ---------- AI GARBAGE ----------
@@ -51,10 +44,6 @@ youtube.com##[page-subtype="home"] ytd-item-section-renderer:has-text("View full
 youtube.com###expandable-metadata:has-text("AI-generated video summary")
 ! Remove the 'Ask' button
 youtube.com##button-view-model > button:has(div.yt-spec-button-shape-next__button-text-content:has-text(Ask))
-youtube.com##yt-button-view-model.ytd-menu-renderer:has(div.ytSpecButtonShapeNextButtonTextContent:has-text(/^Ask$/))
-! 2026-11 Text label dropped, now icon-only (sparkle SVG) with aria-label
-youtube.com##yt-button-view-model:has(.you-chat-entrypoint-button)
-youtube.com##yt-button-view-model:has(button[aria-label="Ask"])
 ! Remove AI chat box on home page
 youtube.com##ytd-rich-section-renderer:has(yt-talk-to-recs-view-model)
 
@@ -195,6 +184,3 @@ youtube.com##+js(aeld, /^mouse(enter|leave)$/, , elements, #description)
 
 ! recommendations sidebar
 youtube.com##ytd-tvfilm-offer-module-renderer
-
-! Hide the "Watch on Youtube" panel for shows/series
-youtube.com##ytd-watch-next-secondary-results-renderer #offer-module
